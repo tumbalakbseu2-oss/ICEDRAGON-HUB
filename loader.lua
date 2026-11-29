@@ -37,6 +37,10 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Symphony Orchestra Simulator",
         LoaderUrl = "https://vampauth.com/v1/loaders/feaa758a3ca9274bdd4f985747157296.lua",
     },
+    [133151378618377] = {
+        Name = "Steal an Anime Pack",
+        LoaderUrl = "https://vampauth.com/v1/loaders/da0a7cd7c3b7abcb65fb513f55b86bd7.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -51,6 +55,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10772237634] = {
         Name = "Symphony Orchestra Simulator",
         LoaderUrl = "https://vampauth.com/v1/loaders/feaa758a3ca9274bdd4f985747157296.lua",
+    },
+    [10701622575] = {
+        Name = "Steal an Anime Pack",
+        LoaderUrl = "https://vampauth.com/v1/loaders/da0a7cd7c3b7abcb65fb513f55b86bd7.lua",
     },
 }
 
