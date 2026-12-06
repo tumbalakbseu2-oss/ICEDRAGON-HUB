@@ -41,6 +41,10 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Steal an Anime Pack",
         LoaderUrl = "https://vampauth.com/v1/loaders/da0a7cd7c3b7abcb65fb513f55b86bd7.lua",
     },
+    [137591092988284] = {
+        Name = "Operation Z-Day",
+        LoaderUrl = "https://vampauth.com/v1/loaders/b1731215f102c6d9050e7e0c50732e26.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -59,6 +63,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10701622575] = {
         Name = "Steal an Anime Pack",
         LoaderUrl = "https://vampauth.com/v1/loaders/da0a7cd7c3b7abcb65fb513f55b86bd7.lua",
+    },
+    [10774046818] = {
+        Name = "Operation Z-Day",
+        LoaderUrl = "https://vampauth.com/v1/loaders/b1731215f102c6d9050e7e0c50732e26.lua",
     },
 }
 
