@@ -45,6 +45,10 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Operation Z-Day",
         LoaderUrl = "https://vampauth.com/v1/loaders/b1731215f102c6d9050e7e0c50732e26.lua",
     },
+    [104950695908342] = {
+        Name = "Find The Anomaly",
+        LoaderUrl = "https://vampauth.com/v1/loaders/66ebcbfcebb52fd218cb825f27fcf479.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -67,6 +71,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10774046818] = {
         Name = "Operation Z-Day",
         LoaderUrl = "https://vampauth.com/v1/loaders/b1731215f102c6d9050e7e0c50732e26.lua",
+    },
+    [10774254581] = {
+        Name = "Find The Anomaly",
+        LoaderUrl = "https://vampauth.com/v1/loaders/66ebcbfcebb52fd218cb825f27fcf479.lua",
     },
 }
 
