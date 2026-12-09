@@ -49,6 +49,10 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Find The Anomaly",
         LoaderUrl = "https://vampauth.com/v1/loaders/66ebcbfcebb52fd218cb825f27fcf479.lua",
     },
+    [128197406771552] = {
+        Name = "RENPO [Alpha]",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/renpo.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -75,6 +79,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10774254581] = {
         Name = "Find The Anomaly",
         LoaderUrl = "https://vampauth.com/v1/loaders/66ebcbfcebb52fd218cb825f27fcf479.lua",
+    },
+    [10712893823] = {
+        Name = "RENPO [Alpha]",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/renpo.lua",
     },
 }
 
