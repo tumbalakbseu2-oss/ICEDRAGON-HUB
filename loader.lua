@@ -53,7 +53,7 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "RENPO [Alpha]",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/renpo.lua",
     },
-    [13464950935522] = {
+    [134649509355224] = {
         Name = "Snipe for Animals",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/snipe_for_animals.lua",
     },
@@ -88,7 +88,7 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "RENPO [Alpha]",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/renpo.lua",
     },
-    [13464950935522] = {
+    [10776692342] = {
         Name = "Snipe for Animals",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/snipe_for_animals.lua",
     },
