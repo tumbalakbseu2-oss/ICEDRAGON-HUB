@@ -57,6 +57,14 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Snipe for Animals",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/snipe_for_animals.lua",
     },
+    [1537690962] = {
+        Name = "Bee Swarm Simulator",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/bss.lua",
+    },
+    [3719762683] = {
+        Name = "Bee Swarm Simulator (Test Realm)",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/bss.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -91,6 +99,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10776692342] = {
         Name = "Snipe for Animals",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/snipe_for_animals.lua",
+    },
+    [601130232] = {
+        Name = "Bee Swarm Simulator",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/bss.lua",
     },
 }
 
