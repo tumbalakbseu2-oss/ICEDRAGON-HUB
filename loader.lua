@@ -73,6 +73,10 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Road to Area 51",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/road_to_area_51.lua",
     },
+    [126585979330205] = {
+        Name = "Hideout",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/hideout.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -119,6 +123,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10776816185] = {
         Name = "Road to Area 51",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/road_to_area_51.lua",
+    },
+    [10774617307] = {
+        Name = "Hideout",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/hideout.lua",
     },
 }
 
