@@ -77,6 +77,10 @@ local GAMES_BY_PLACE_ID: { [number]: { Name: string, LoaderUrl: string } } = {
         Name = "Hideout",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/hideout.lua",
     },
+    [107432910600267] = {
+        Name = "Deceive",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/deceive.lua",
+    },
 }
 
 local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
@@ -127,6 +131,10 @@ local GAMES_BY_GAME_ID: { [number]: { Name: string, LoaderUrl: string } } = {
     [10774617307] = {
         Name = "Hideout",
         LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/hideout.lua",
+    },
+    [10765739841] = {
+        Name = "Deceive",
+        LoaderUrl = "https://raw.githubusercontent.com/tumbalakbseu2-oss/ICEDRAGON-HUB/main/games/deceive.lua",
     },
 }
 
